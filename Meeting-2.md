@@ -1,6 +1,6 @@
 Minutes from Meeting
 
-Date 9/9/2024 
+Date 9/8/2024 
 
 Members in attendance:
     Sam K.

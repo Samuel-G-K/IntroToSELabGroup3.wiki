@@ -10,4 +10,5 @@ Members in attendance:
 
 We used this meeting to make sure everything was in order for 
 turning in the SRS document for sprint 1. Along with making sure
-the SRS document was readable and understandable.
+the SRS document was readable and understandable. Also made sure other 
+requirements were met on the rubric.

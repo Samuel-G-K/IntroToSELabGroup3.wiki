@@ -1,1 +1,9 @@
-Welcome to the IntroToSELabGroup3 wiki!
+8/26/24 First Meeting - Sam McInnis
+
+We met our team mates and introduced ourselves. 
+
+We discussed our strong suits and experiences along with what languages would be needed for this project.
+
+We created a Github repository, owned by Sam K., and begin to read over the requirements and rubric for sprint 1.
+
+We created a groupchat for our members. 

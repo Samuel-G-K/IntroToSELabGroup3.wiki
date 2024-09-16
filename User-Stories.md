@@ -1,7 +1,7 @@
                                                                           USER STORIES
 ***
 
-                                                                            **CUSTOMER**
+                                                                            CUSTOMER
 ***
 
                                                                              LOGIN
@@ -52,4 +52,23 @@
 
                        C.5 User tries to checkout without   Block the checkout until information provided                  NEEDS TO BE ADDRESSED
                            providing payment information
-                           
+***
+
+                                                                             ADMIN
+***
+                                                                             LOGIN
+***
+                             ACTION                                WHAT SHOULD HAPPEN                                     REQUIREMENT MET?
+
+                       A.1 Admin tries to log in         Make sure info is in system and if does allow user in           Planned for in 3.1.3
+
+                       A.2 Admin tries to make account   Required information is asked for and saved,                    Planned for in 3.1.3
+                                                         receive verification from owner/admins
+
+                       A.3 Admin tries to delete account Account is removed from system                                  Planned for in 3.1.3
+
+                       A.4 Admin tries change            Info is changed within system                                   Planned for in 3.1.3
+                           information
+
+                       A.5 Admin tries do admin commands Checks if user is an admin. If not don't allow,                 Planned for in 2.3, 2.2
+                                                         if is do allow

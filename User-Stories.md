@@ -1,6 +1,9 @@
                                                                           USER STORIES
 ***
 
+                                                                            **CUSTOMER**
+***
+
                                                                              LOGIN
 ***
 

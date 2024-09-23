@@ -1,4 +1,4 @@
-Meeting 4
+Meeting 4  
 9/23/24
 
 Members Present: Sam Karahalis, Seth Sorgen, CJ Parker, Ash Duncan

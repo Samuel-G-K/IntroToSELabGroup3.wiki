@@ -1,0 +1,1 @@
+Members Present: Sam Karahalis, Seth Sorgen

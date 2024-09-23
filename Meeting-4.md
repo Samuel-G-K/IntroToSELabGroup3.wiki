@@ -1,1 +1,1 @@
-Members Present: Sam Karahalis, Seth Sorgen, CJ Parker
+Members Present: Sam Karahalis, Seth Sorgen, CJ Parker, Ash Duncan

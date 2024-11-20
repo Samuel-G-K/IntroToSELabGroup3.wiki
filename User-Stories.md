@@ -8,17 +8,17 @@
 ***
 
                              ACTION                                WHAT SHOULD HAPPEN                                     REQUIREMENT MET?
+                       
+                       LB.1 Buyer tries to make account    Required information is asked for and saved                     Planned for in 3.1.3
 
-                       LB.1 Buyer tries to log in          Make sure info is in system and if does allow user in           Planned for in 3.1.3
+                       LB.2 Buyer tries to log in          Make sure info is in system and if does allow user in           Planned for in 3.1.3
 
-                       LB.2 Buyer tries to make account    Required information is asked for and saved                     Planned for in 3.1.3
+                       LB.3 Buyer tries change information Info is changed within system                                   Planned for in 3.1.3
 
-                       LB.3 Buyer tries to delete account  Account is removed from system                                  Planned for in 3.1.3
-
-                       LB.4 Buyer tries change information Info is changed within system                                   Planned for in 3.1.3
-
-                       LB.5 Buyer tries do admin commands  Checks if Buyer is an admin. If not don't allow,                Planned for in 2.3, 2.2
+                       LB.4 Buyer tries do admin commands  Checks if Buyer is an admin. If not don't allow,                Planned for in 2.3, 2.2
                                                            if they are allow the action to be performed
+
+                       LB.5 Buyer tries to delete account  Account is removed from system                                  Planned for in 3.1.3
 ***
                                                                               SHOPPING
 ***
@@ -61,18 +61,19 @@
 ***
                              ACTION                                WHAT SHOULD HAPPEN                                     REQUIREMENT MET?
 
-                       LA.1 Admin tries to log in         Make sure info is in system and if does allow user in           Planned for in 3.1.3
-
-                       LA.2 Admin tries to make account   Required information is asked for and saved,                    Planned for in 3.1.3
+                       LA.1 Admin tries to make account   Required information is asked for and saved,                    Planned for in 3.1.3
                                                          receive verification from owner/admins
 
-                       LA.3 Admin tries to delete account Account is removed from system                                  Planned for in 3.1.3
+                       LA.2 Admin tries to log in         Make sure info is in system and if does allow user in           Planned for in 3.1.3
 
-                       LA.4 Admin tries change            Info is changed within system                                   Planned for in 3.1.3
+                       LA.3 Admin tries change            Info is changed within system                                   Planned for in 3.1.3
                            information
 
-                       LA.5 Admin tries do admin commands Checks if user is an admin. If not don't allow,                 Planned for in 2.3, 2.2
+                       LA.4 Admin tries do admin commands Checks if user is an admin. If not don't allow,                 Planned for in 2.3, 2.2
                                                          if is do allow
+
+                       LA.5 Admin tries to delete account Account is removed from system                                  Planned for in 3.1.3
+
 ***
                                                                             Inventory
 ***
@@ -80,13 +81,14 @@
 
                        IA.1 Add item to inventory         Item added to inventory                                         Planned for in 3.1.2
 
-                       IA.2 Remove item from inventory    Item removed from inventory                                     Planned for in 3.1.2                                                        
+                       IA.2 Change Stock                  Stock amount changed                                            Planned for in 3.1.2
 
-                       IA.3 Change Stock                  Stock amount changed                                            Planned for in 3.1.2
+                       IA.3 Change Price                  Price changed                                                   NEEDS TO BE ADDRESSED
 
-                       IA.4 Change Price                  Price changed                                                   NEEDS TO BE ADDRESSED
+                       IA.4 Change Name                   Item name changed                                               NEEDS TO BE ADDRESSED
 
-                       IA.5 Change Name                   Item name changed                                               NEEDS TO BE ADDRESSED
+                       IA.5 Remove item from inventory    Item removed from inventory                                     Planned for in 3.1.2                                                        
+
 ***
                                                                               SELLER
 ***
@@ -94,19 +96,19 @@
 ***
                              ACTION                                WHAT SHOULD HAPPEN                                     REQUIREMENT MET?
 
-                       LS.1 Seller tries to log in        Make sure info is in system and if does allow user in           Planned for in 3.1.3
-
-                       LS.2 Seller tries to make account  Required information is asked for and saved,                    Planned for in 3.1.3
+                       LS.1 Seller tries to make account  Required information is asked for and saved,                    Planned for in 3.1.3
                                                           receive verification from owner/admins
 
-                       LS.3 Seller tries to delete        Account is removed from system                                  Planned for in 3.1.3
-                            account
+                       LS.2 Seller tries to log in        Make sure info is in system and if does allow user in           Planned for in 3.1.3
 
-                       LS.4 Seller tries change           Info is changed within system                                   Planned for in 3.1.3
+                       LS.3 Seller tries change           Info is changed within system                                   Planned for in 3.1.3
                             information
 
-                       LS.5 Seller tries do seller        Checks if user is a seller. If not don't allow,                 Planned for in 2.3, 2.2
+                       LS.4 Seller tries do seller        Checks if user is a seller. If not don't allow,                 Planned for in 2.3, 2.2
                             commands                      if is do allow
+
+                       LS.5 Seller tries to delete        Account is removed from system                                  Planned for in 3.1.3
+                            account
 ***
                                                                              Inventory
 ***
